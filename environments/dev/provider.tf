@@ -6,11 +6,11 @@ terraform {
     }
   }
   backend "azurerm" {
-    resource_group_name = "infosys"
+    resource_group_name  = "infosys"
     storage_account_name = "storageatfstate"
-    container_name = "tfstatecontainer"
-    key = "dev.tfstate"
-    
+    container_name       = "tfstatecontainer"
+    key                  = "dev.tfstate"
+
   }
 }
 provider "azurerm" {
